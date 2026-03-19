@@ -1,0 +1,10 @@
+{
+  "name": "SignVerse AR - 手语识别与翻译",
+  "category": "AR / 计算机视觉",
+  "icon": "🤟",
+  "description": "基于 MediaPipe HandLandmarker 的实时手语识别系统。全屏摄像头 + 多巴胺粒子特效追踪 21 个手部关节，支持 ASL 字母、数字、常用手势的中英双语翻译，内置 7 套分级学习课程和 30+ 手势资料库。",
+  "author": "阳仔AI",
+  "tags": ["手语", "MediaPipe", "AR", "计算机视觉", "React", "Canvas", "实时识别"],
+  "version": "1.0.0",
+  "github": "https://github.com/MindDock/sign-language-ar"
+}
