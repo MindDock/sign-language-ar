@@ -15,14 +15,11 @@ let handLandmarker: HandLandmarker | null = null;
 let lastTimestamp = -1;
 
 export async function initMediaPipe(): Promise<void> {
-  const vision = await FilesetResolver.forVisionTasks(
-    'https://cdn.jsdelivr.net/npm/@mediapipe/tasks-vision@0.10.14/wasm'
-  );
+  const vision = await FilesetResolver.forVisionTasks('/wasm');
 
   handLandmarker = await HandLandmarker.createFromOptions(vision, {
     baseOptions: {
-      modelAssetPath:
-        'https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/latest/hand_landmarker.task',
+      modelAssetPath: '/models/hand_landmarker.task',
       delegate: 'GPU',
     },
     numHands: 2,
